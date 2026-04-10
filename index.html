@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixabooth — Unforgettable Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">Pixa<span>booth</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="btn-nav">Book Now</a></li>
+        <li><a href="client-login.html" class="btn-client-login">Client Login</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Book Now</a></li>
+      <li><a href="client-login.html">Client Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag">✨ Est. 2015 · Trusted by 1000+ events</span>
+      <h1>Make Every Moment <br /><em>Picture Perfect</em></h1>
+      <p>Premium photo booth hire for weddings, birthdays, corporate events &amp; more. Bringing fun, laughter and lasting memories to every celebration.</p>
+      <div class="hero-cta">
+        <a href="#packages" class="btn btn-primary">View Packages</a>
+        <a href="#contact" class="btn btn-outline">Get a Free Quote</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>1,000+</strong><span>Events</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5★</strong><span>Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>100%</strong><span>Fun Guaranteed</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-stack">
+        <div class="photo-card photo-card-1">
+          <div class="photo-img img-wedding"></div>
+          <span>Wedding</span>
+        </div>
+        <div class="photo-card photo-card-2">
+          <div class="photo-img img-birthday"></div>
+          <span>Birthday</span>
+        </div>
+        <div class="photo-card photo-card-3">
+          <div class="photo-img img-corporate"></div>
+          <span>Corporate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted">
+    <p>Trusted by</p>
+    <div class="trusted-logos">
+      <span>Hilton Hotels</span>
+      <span>Manchester City FC</span>
+      <span>Marriott</span>
+      <span>ITV</span>
+      <span>Warner Bros.</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2>Our Photo Booth Range</h2>
+        <p>Something for every event style and budget</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--pink);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <h3>Classic Open Booth</h3>
+          <p>Our most popular choice. An elegant open-air setup with a stunning backdrop, instant prints and unlimited fun for all your guests.</p>
+          <ul>
+            <li>Unlimited prints</li>
+            <li>Choice of backdrop</li>
+            <li>Full props box</li>
+            <li>Friendly attendant</li>
+          </ul>
+          <a href="#packages" class="service-link">From £299 →</a>
+        </div>
+
+        <div class="service-card featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-icon" style="background:var(--purple);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>360° Video Booth</h3>
+          <p>The ultimate showstopper. Guests step onto the platform and our slow-motion camera spins 360° to capture every angle in stunning detail.</p>
+          <ul>
+            <li>Slow-motion video</li>
+            <li>Instant sharing</li>
+            <li>LED ring lighting</li>
+            <li>Branded overlays</li>
+          </ul>
+          <a href="#packages" class="service-link">From £399 →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--gold);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Magic Mirror Booth</h3>
+          <p>A full-length interactive mirror that speaks to guests, adds fun animations and prints a gorgeous keepsake photo in under 10 seconds.</p>
+          <ul>
+            <li>Full-length mirror</li>
+            <li>Animated overlays</li>
+            <li>Signature capture</li>
+            <li>Instant prints</li>
+          </ul>
+          <a href="#packages" class="service-link">From £349 →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="background:var(--teal);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>Enclosed Pod Booth</h3>
+          <p>A private, luxurious enclosed booth for intimate photos. Perfect for weddings where couples want that special, secluded moment.</p>
+          <ul>
+            <li>Private enclosure</li>
+            <li>Studio lighting</li>
+            <li>Premium prints</li>
+            <li>USB photo gallery</li>
+          </ul>
+          <a href="#packages" class="service-link">From £349 →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Simple as 1-2-3</span>
+        <h2>How It Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <h3>Choose Your Booth</h3>
+          <p>Browse our range and pick the booth and package that suits your event and budget.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <h3>Book &amp; Customise</h3>
+          <p>Reserve your date with a small deposit. We'll personalise the design, backdrop &amp; props for your event.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <h3>Party &amp; Print</h3>
+          <p>We set up, manage everything on the day and pack away — leaving you free to enjoy the party!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2>Simple, Transparent Packages</h2>
+        <p>No hidden fees. Everything you need included.</p>
+      </div>
+      <div class="packages-grid">
+
+        <div class="package-card">
+          <div class="package-header" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <span class="package-name">Silver</span>
+            <div class="package-price">
+              <span class="price">£299</span>
+              <span class="duration">/ 3 hrs</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li>✓ Open Air Booth</li>
+            <li>✓ 3 Hours Hire</li>
+            <li>✓ Unlimited Prints</li>
+            <li>✓ Props Box</li>
+            <li>✓ 1 Backdrop Choice</li>
+            <li>✓ Friendly Attendant</li>
+            <li>✓ Online Gallery</li>
+            <li class="na">✗ Personalised Design</li>
+            <li class="na">✗ Video Sharing</li>
+            <li class="na">✗ GIF Booth</li>
+          </ul>
+          <a href="#contact" class="btn btn-package">Book Silver</a>
+        </div>
+
+        <div class="package-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="package-header" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <span class="package-name">Gold</span>
+            <div class="package-price">
+              <span class="price">£399</span>
+              <span class="duration">/ 4 hrs</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li>✓ Open Air Booth</li>
+            <li>✓ 4 Hours Hire</li>
+            <li>✓ Unlimited Prints</li>
+            <li>✓ Deluxe Props Box</li>
+            <li>✓ 2 Backdrop Choices</li>
+            <li>✓ Friendly Attendant</li>
+            <li>✓ Online Gallery</li>
+            <li>✓ Personalised Design</li>
+            <li>✓ Video Sharing</li>
+            <li class="na">✗ GIF Booth</li>
+          </ul>
+          <a href="#contact" class="btn btn-package-featured">Book Gold</a>
+        </div>
+
+        <div class="package-card">
+          <div class="package-header" style="background: linear-gradient(135deg, #f6d365, #fda085);">
+            <span class="package-name">Platinum</span>
+            <div class="package-price">
+              <span class="price">£549</span>
+              <span class="duration">/ 5 hrs</span>
+            </div>
+          </div>
+          <ul class="package-features">
+            <li>✓ 360° or Magic Mirror</li>
+            <li>✓ 5 Hours Hire</li>
+            <li>✓ Unlimited Prints</li>
+            <li>✓ Luxury Props Box</li>
+            <li>✓ 3 Backdrop Choices</li>
+            <li>✓ Dedicated Attendant</li>
+            <li>✓ Online Gallery</li>
+            <li>✓ Personalised Design</li>
+            <li>✓ Video Sharing</li>
+            <li>✓ GIF Booth Included</li>
+          </ul>
+          <a href="#contact" class="btn btn-package">Book Platinum</a>
+        </div>
+
+      </div>
+      <p class="packages-note">All packages include free setup &amp; breakdown · Travel within 30 miles free · Fully insured</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2>Moments We've Captured</h2>
+        <p>Real events, real memories</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-large" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+        <div class="gallery-overlay"><span>Wedding · Manchester</span></div>
+      </div>
+      <div class="gallery-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+        <div class="gallery-overlay"><span>Birthday Party</span></div>
+      </div>
+      <div class="gallery-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+        <div class="gallery-overlay"><span>360° Booth · Leeds</span></div>
+      </div>
+      <div class="gallery-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+        <div class="gallery-overlay"><span>Prom Night</span></div>
+      </div>
+      <div class="gallery-item gi-large" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+        <div class="gallery-overlay"><span>Corporate Event · London</span></div>
+      </div>
+      <div class="gallery-item" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+        <div class="gallery-overlay"><span>Magic Mirror</span></div>
+      </div>
+      <div class="gallery-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="gallery-overlay"><span>Christmas Party</span></div>
+      </div>
+      <div class="gallery-item gi-tall" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+        <div class="gallery-overlay"><span>Sweet 16 · Birmingham</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">Reviews</span>
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Absolutely fantastic service from start to finish! The 360 booth was the highlight of our wedding reception. Every single guest loved it and the photos are incredible."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">S</div>
+            <div>
+              <strong>Sarah &amp; James T.</strong>
+              <span>Wedding · Manchester</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Booked the magic mirror for my daughter's 18th and it was a huge hit. Setup was quick, the attendant was lovely and the prints were amazing quality. Will definitely book again!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">M</div>
+            <div>
+              <strong>Michelle R.</strong>
+              <span>18th Birthday · Leeds</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Used Pixabooth for our company Christmas party — the branded prints and customised overlay were spot on. Professional, punctual and great value. Highly recommended."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">D</div>
+            <div>
+              <strong>David K.</strong>
+              <span>Corporate Event · London</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The open air booth was perfect for our garden party. Great props, brilliant photos and the online gallery was a lovely touch — all our guests could download their pictures!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">L</div>
+            <div>
+              <strong>Lucy P.</strong>
+              <span>Garden Party · Birmingham</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / BOOKING -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Ready to Make Memories?</h2>
+        <p>Get in touch for a free, no-obligation quote. We'd love to be part of your special event.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <span>07493 339 667</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email Us</strong>
+              <span>hello@pixabooth.co.uk</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Coverage Area</strong>
+              <span>Nationwide UK coverage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Event Type</label>
+            <select>
+              <option value="">Select event type</option>
+              <option>Wedding</option>
+              <option>Birthday Party</option>
+              <option>Corporate Event</option>
+              <option>Prom / School Event</option>
+              <option>Christmas Party</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Event Date</label>
+            <input type="date" />
+          </div>
+        </div>
+        <div class="form-group full">
+          <label>Booth Preference</label>
+          <select>
+            <option value="">Select a booth</option>
+            <option>Classic Open Booth</option>
+            <option>360° Video Booth</option>
+            <option>Magic Mirror Booth</option>
+            <option>Enclosed Pod Booth</option>
+            <option>Not Sure — Advise Me!</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label>Message</label>
+          <textarea rows="4" placeholder="Tell us a little about your event..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">Pixa<span>booth</span></a>
+        <p>Creating unforgettable memories across the UK since 2015. Fully insured, professional &amp; fun.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="TikTok">t</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Classic Open Booth</a></li>
+          <li><a href="#services">360° Video Booth</a></li>
+          <li><a href="#services">Magic Mirror Booth</a></li>
+          <li><a href="#services">Enclosed Pod Booth</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="client-login.html">Client Login</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Events We Cover</h4>
+        <ul>
+          <li><a href="#">Weddings</a></li>
+          <li><a href="#">Birthdays</a></li>
+          <li><a href="#">Corporate</a></li>
+          <li><a href="#">Proms &amp; Schools</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pixabooth. All rights reserved. · <a href="#">Privacy Policy</a> · <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
